@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="student/WorldStoreEcommarce.csproj" />
+  <Project Path="WorldStore.Business/WorldStore.Business.csproj" />
+  <Project Path="WorldStore.DataAccess/WorldStore.DataAccess.csproj" />
+  <Project Path="WorldStore.Models/WorldStore.Models.csproj" />
+</Solution>

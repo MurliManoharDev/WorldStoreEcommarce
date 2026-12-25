@@ -1,0 +1,6 @@
+# Visual Studio cache and local settings
+.vs/
+bin/
+obj/
+*.user
+*.suo
